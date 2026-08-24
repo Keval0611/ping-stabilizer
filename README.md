@@ -15,7 +15,7 @@ A lightweight desktop telemetry tool and network optimizer designed to detect la
 ## Usage
 1. Clone repository:
    ```bash
-   git clone [https://github.com/keval0611/ping-stabilizer.git](https://github.com/keval0611/ping-stabilizer.git)
+   git clone https://github.com/keval0611/ping-stabilizer.git
    cd ping-stabilizer
    ```
 2. Run tool (Administrator recommended for adapter tuning):
